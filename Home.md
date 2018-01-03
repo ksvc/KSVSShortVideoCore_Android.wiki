@@ -4,7 +4,7 @@
 ### 1.1 运行环境
 * 支持环境：armv7a、x86、arm64
 * 最小支持Android系统版本：Android 4.4(API 19)
-### 1.2 工程配置-[具体详情查看Readme文件](https://github.com/ksvc/KSVSShortVideoKit_Android)
+### 1.2 工程配置-[具体详情查看Readme文件](https://github.com/ksvc/KSVSShortVideoCore_Android)
 * 按照Readme中描述，通过Gradle引用相关的第三方库
 * 按照Readme中描述，配置好AndroidMainfest文件
 * 通过github下载相应的AAR或者通过jCenter依赖相应的aar
