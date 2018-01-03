@@ -1,0 +1,9 @@
+# [[金山云短视频解决方案|Home]]
+## [[集成说明|https://github.com/ksvc/KSVSShortVideoCore_Android/wiki#1-%E9%9B%86%E6%88%90%E8%AF%B4%E6%98%8E]]
+## [[集成流程|https://github.com/ksvc/KSVSShortVideoCore_Android/wiki#2-%E9%9B%86%E6%88%90%E6%B5%81%E7%A8%8B]]
+* [[鉴权|https://github.com/ksvc/KSVSShortVideoCore_Android/wiki#21-%E9%89%B4%E6%9D%83]]
+* [[视频上传|https://github.com/ksvc/KSVSShortVideoCore_Android/wiki#22-%E8%A7%86%E9%A2%91%E4%B8%8A%E4%BC%A0]]
+## [[错误码|https://github.com/ksvc/KSVSShortVideoKit_Android/wiki/%E9%94%99%E8%AF%AF%E7%A0%81]]
+## 具体接口
+* [[IKSVSShortVideoAuthListener|https://github.com/ksvc/KSVSShortVideoKit_Android/wiki/IKSVSShortVideoAuthListener]]
+* [[IKSVSShortVideoListener|https://github.com/ksvc/KSVSShortVideoKit_Android/wiki/IKSVSShortVideoListener]]
