@@ -13,7 +13,7 @@
 ## 2. 集成流程
 ### 2.1 鉴权
 
-IKSVSShortVideoAuthListener 具体方法解释详见：[IKSVSShortVideoAuthListener](https://github.com/ksvc/KSVSShortVideoKit_Android/wiki/IKSVSShortVideoAuthListener)
+IKSVSShortVideoAuthListener 具体说明详见：[IKSVSShortVideoAuthListener](https://github.com/ksvc/KSVSShortVideoKit_Android/wiki/IKSVSShortVideoAuthListener)
 
 1. 注册鉴权监听器
 ```java
@@ -28,7 +28,7 @@ IKSVSShortVideoAuthListener 具体方法解释详见：[IKSVSShortVideoAuthListe
  /**
   *  鉴权成功或者失败，都会通过IKSVSShortVideoAuthListener返回结果
   *  @param: SDKToken,在金山云短视频解决方案官网申请得到，具体申请流程查看readme文件
-  *  @param: UserToken,释义查看readme文件，如果不使用二次鉴权，这个值可以为空，如果使用，请联系自己的服务器分发。
+  *  @param: UserToken,释义查看readme文件，如果不使用二次鉴权，这个值可以为空字符串，如果使用，请联系自己的服务器分发。
   */
   KSVSShortVideoKit.authorize(Context,SDKToken, UserToken);
 ```
@@ -50,23 +50,23 @@ IKSVSShortVideoAuthListener 具体方法解释详见：[IKSVSShortVideoAuthListe
 ```
 因为IKSVSShortVideoAuthListener的onFailed方法会在任何时候回调，所以必须保证有一个IKSVSShortVideoAuthListener不能被回收，
 这样我们才能处理所有的失败消息。
-1. 按照Demo上的试例，我们可以在Application中注册一个监听器，这个监听器在任何的时候都不去销毁。
+1. 按照Demo上的示例，我们可以在Application中注册一个监听器，这个监听器在任何的时候都不去销毁。
 2. 在需要鉴权的Activity中(一般是有登录功能的Activity里)，我们进行鉴权，这个时候可以在Add一个IKSVSShortVideoAuthListener，
-在收到鉴权成功或者失败的消息是，直接remove掉这次添加的Listener。
-3. 如果在正常的时候录制、播放、推荐等页面时出现鉴权过期。此时会回调Application中IKSVSShortVideoAuthListener接口，可以在失败
+在收到鉴权成功或者失败的消息时，直接remove掉这次添加的Listener。
+3. 如果在正常的上传时出现鉴权过期。此时会回调Application中IKSVSShortVideoAuthListener接口，可以在失败
 时弹出提示或者增加自己的处理逻辑
 ```
 
 ### 2.2 视频上传
  
- 为了让您更加方便使用云存储，SDK给您提供简单好用的上传接口。调用上传分方法，可以简单快速的上传生成的视频文件到金山云存储上。
+ 为了让您更加方便使用云存储，SDK给您提供简单好用的上传接口。调用上传方法，可以简单快速的上传生成的视频文件到金山云存储上。
  
- IKSVSShortVideoListener 具体方法解释详见：[IKSVSShortVideoListener](https://github.com/ksvc/KSVSShortVideoKit_Android/wiki/IKSVSShortVideoListener)
+ IKSVSShortVideoListener 具体说明详见：[IKSVSShortVideoListener](https://github.com/ksvc/KSVSShortVideoKit_Android/wiki/IKSVSShortVideoListener)
 
 
  1. 上传视频(只支持mp4文件的上传)
  
-**注意：目前支持的最大同时上传一个文件，不支持多文件同时上传**
+**注意：目前仅支持同时上传一个文件，不支持多文件同时上传**
 ```java
 /**
  * @param Context:上下文
@@ -89,6 +89,6 @@ IKSVSShortVideoAuthListener 具体方法解释详见：[IKSVSShortVideoAuthListe
 * UploadFile方法用于视频文件以及图片资源的上传，会上传到金山云存储对应的位置
 * 为了让每个用户上传的文件不会出现冲突情况，请一定提供一个唯一的用户ID
 * 上传了视频，您一定需要头像的地址:可以看看UploadActivity中的实现，在IKSVSShortVideoListener的onInfo方法中,通过data.getString(IKSVSShortVideoUpload.UPLOAD_INFO_FILE_PATH);就能拿到具体的地址了
-* 拿到地址之后要怎么处理：最好叫您APP服务端同学存一下这个地址。不然...万一APP忘了这个地址咋办
+* 拿到地址之后要怎么处理：最好叫您服务端同学存一下这个地址。不然...万一APP忘了这个地址咋办
 * 千万注意：暂时不支持多文件同时上传
 
