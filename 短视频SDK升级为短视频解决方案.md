@@ -104,10 +104,10 @@
 ```
 以下两个地址，建议您关注以下
 
-[想不想知道第三个参数干嘛的，去WIKI中查看吧。你会发现不一样的天地!](https://github.com/ksvc/KSVSShortVideoKit_Android#22-%E9%89%B4%E6%9D%83%E6%B5%81%E7%A8%8B)
+[想不想知道第三个参数干嘛的，去WIKI中查看吧。你会发现不一样的天地!](https://github.com/ksvc/KSVSShortVideoCore_Android#22-%E9%89%B4%E6%9D%83%E6%B5%81%E7%A8%8B)
 
-[教你如何优雅的使用鉴权](https://github.com/ksvc/KSVSShortVideoKit_Android/wiki#21-%E9%89%B4%E6%9D%83)
+[教你如何优雅的使用鉴权](https://github.com/ksvc/KSVSShortVideoCore_Android/wiki#21-%E9%89%B4%E6%9D%83)
 
 ## 5 其他内容到WIKI中查看
 
-[点击这个地址看看其他的内容吧]()
+[点击这个地址看看其他的内容吧](https://github.com/ksvc/KSVSShortVideoCore_Android/wiki)
