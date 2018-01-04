@@ -11,6 +11,7 @@
 * 复制demo中的KSVSShortVideoKit类到自己的工程
 
 ## 2. 集成流程
+ 如果您使用过短视频SDK **“KSYMediaEditorKit_Android”**，需要升级为KSVSShortVideoCore_Android，请跳转到[这里](https://github.com/ksvc/KSVSShortVideoCore_Android/wiki/%E7%9F%AD%E8%A7%86%E9%A2%91SDK%E5%8D%87%E7%BA%A7%E4%B8%BA%E7%9F%AD%E8%A7%86%E9%A2%91%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
 ### 2.1 鉴权
 
 IKSVSShortVideoAuthListener 具体说明详见：[IKSVSShortVideoAuthListener](https://github.com/ksvc/KSVSShortVideoKit_Android/wiki/IKSVSShortVideoAuthListener)
