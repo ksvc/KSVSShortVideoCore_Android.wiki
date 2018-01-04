@@ -19,7 +19,7 @@
 
 ```
     // 短视频解决方案，如果您不想导入AAR，可以直接使用这个依赖
-    //compile 'com.ksyun.ts:ShortVideoCore:1.1.0'
+    compile 'com.ksyun.ts:ShortVideoCore:1.1.0'
     compile 'io.reactivex.rxjava2:rxjava:2.0.1'
     compile 'io.reactivex.rxjava2:rxandroid:2.0.1'
     compile 'com.squareup.retrofit2:retrofit:2.3.0'
